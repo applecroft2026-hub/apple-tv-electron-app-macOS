@@ -1,14 +1,5 @@
 ---
 
-### Unos consejos finales:
-1.  **Iconos:** Para que el README tenga iconos, puedes usar emojis (como hice arriba) o librerías como **FontAwesome** si los quieres dentro de la app.
-2.  **Imágenes:** Antes de borrar la carpeta de tu PC, toma un par de fotos (capturas de pantalla) de la app funcionando. Súbelas a GitHub en una carpeta llamada `assets` para que el README las pueda mostrar.
-3.  **Seguridad:** Recuerda que al ejecutar `npm install` tras borrar todo, Node.js usará tu `package.json` para dejar todo exactamente como estabaPara que tu repositorio se vea profesional y cualquier persona (o tú mismo en el futuro) sepa cómo usarlo, aquí tienes una estructura de **README.md** lista para copiar y pegar.
-
-Este archivo incluye secciones para imágenes, iconos y los comandos técnicos necesarios para tu entorno de desarrollo con Electron.
-
----
-
 ### README.md
 ```markdown
 #  Apple TV for Windows - Electron Clone
