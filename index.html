@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Apple TV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="mac-buttons">
+    <button class="close"></button>
+    <button class="minimize"></button>
+    <button class="maximize"></button>
+  </div>
+<webview
+  id="whatsapp"
+  src="https://tv.apple.com/co"
+  useragent="Mozilla/5.0 (Macintosh; Intel Mac OS X 13_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
+  allowpopups
+  style="position:absolute; top:0; left:0; width:100%; height:100%; border:none; z-index:0;"
+></webview>
+
+
+  <script src="buttons.js"></script>
+</body>
+</html>

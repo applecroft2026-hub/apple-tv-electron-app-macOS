@@ -1,0 +1,45 @@
+{
+  "name": "apple-tv",
+  "version": "1.0.0",
+  "description": "Aplicación tipo presentación creada con Electron, con estilo macOS y carga de Apple TV.",
+  "main": "main.js",
+  "author": "Sirk Snake",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.snake.apple-tv",
+    "productName": "Apple TV",
+    "copyright": "© 2025 Snake Inc.",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "preload.js",
+      "assets/**/*",
+      "style.css",
+      "buttons.js"
+      
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.png"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png"
+    }
+  }
+}

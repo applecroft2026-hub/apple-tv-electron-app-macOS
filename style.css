@@ -1,0 +1,41 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(25px) saturate(180%);
+  border-radius: 18px;
+  overflow: hidden;
+  user-select: none;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif;
+}
+
+#mac-buttons {
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  display: flex;
+  gap: 8px;
+  z-index: 9999;
+}
+
+#mac-buttons button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+#mac-buttons button:hover {
+  transform: scale(1.2);
+}
+
+button.close { background: #ff5f57; }
+button.minimize { background: #ffbd2e; }
+button.maximize { background: #28c940; }
+
+webview {
+  border: none;
+}
